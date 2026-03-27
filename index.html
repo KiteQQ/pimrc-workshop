@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PIMRC Workshop</title>
+
+<style>
+body {
+    margin: 0;
+    background: #f2f2f2;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ===== 页面 ===== */
+.wrapper {
+    width: 920px;
+    margin: 30px auto;
+    background: white;
+    box-shadow: 0 0 12px rgba(0,0,0,0.12);
+    padding: 20px 30px 30px 30px;
+}
+
+/* ===== 顶部三栏 ===== */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 3px solid #1f5aa6;
+    padding-bottom: 10px;
+}
+
+.header-left {
+    display: flex;
+    flex-direction: column;   /* 🔥 上下排列 */
+    align-items: flex-start;
+    gap: 5px;
+}
+
+/* 上面的IEEE logo */
+.logo-top {
+    height: 60px;
+}
+
+/* 下面的ComSoc logo */
+.logo-bottom {
+    height: 40px;
+}
+.header-right img {
+    height: 40px;
+}
+
+/* 中间标题 */
+.header-center {
+    text-align: center;
+    flex: 1;
+    padding: 0 15px;
+}
+
+.title {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.subtitle {
+    font-size: 14px;
+    margin-top: 5px;
+    color: #444;
+}
+
+.date {
+    font-size: 14px;
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+/* ===== 蓝条 ===== */
+.section-title {
+    background: #1f5aa6;
+    color: white;
+    padding: 8px 12px;
+    font-weight: 600;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+/* ===== 正文 ===== */
+p {
+    font-size: 15px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+ul {
+    font-size: 15px;
+    padding-left: 20px;
+}
+
+li {
+    margin: 5px 0;
+}
+
+/* ===== 双栏 ===== */
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.col {
+    width: 50%;
+}
+
+/* ===== 底部 ===== */
+.bottom {
+    display: flex;
+    gap: 20px;
+}
+
+.box {
+    width: 50%;
+}
+
+.bold {
+    font-weight: 600;
+}
+
+a {
+    color: #1f5aa6;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+</style>
+</head>
+
+body {
+    margin: 0;
+    background: #f2f2f2;
+    font-family: Calibri, "Segoe UI", Arial, sans-serif;
+}
+
+<div class="wrapper">
+
+<!-- ===== Header ===== -->
+<div class="header">
+
+    <!-- 左logo -->
+<div class="header-left">
+    <img src="ieee-pimrc-r.png" alt="IEEE Logo" class="logo-top">
+    <img src="ieee-comsoc-new@2x.png" alt="ComSoc Logo" class="logo-bottom">
+</div>
+
+    <!-- 中间文字 -->
+    <div class="header-center">
+        <div class="title">
+            Workshop on Integrating Low-Power Transmission, Sensing, and Learning for Sustainable IoT
+        </div>
+        <div class="subtitle">
+            In conjunction with IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC) 
+        </div>
+        <div class="date">
+            1–4 September 2026 // Singapore
+        </div>
+    </div>
+
+    <!-- 右logo -->
+    <div class="header-right">
+        <img src="ieee@2x.png" alt="IEEE Logo">
+    </div>
+
+</div>
+
+
+
+<!-- ===== Scope ===== -->
+<div class="section-title">Workshop Scope</div>
+
+<p>
+The sixth-generation (6G) mobile networks are posed to meet unprecedented requirements in throughput, latency, reliability, and massive connectivity. Within the hyper-connected ecosystem, the Internet of Things (IoT) will fundamentally reshape modern life, powering applications in smart cities, industrial automation, healthcare, and intelligent transportation through large-scale sensing and data utilization. As the dawn of 6G approaches, IoT is evolving from pervasive connectivity to become the cornerstone of future ubiquitous intelligence. This evolution necessitates a radical paradigm shift in how devices communicate with and perceive their environment, anchored by three pillars: sustainable low-power transmission, high-precision sensing, and intelligence.
+</p>
+
+<p>
+Ambient IoT emerges as a transformative paradigm by leveraging energy harvesting and passive backscatter communication, enabling devices to operate without dedicated power sources. The potential of ambient IoT is further amplified by mutualistic transmission strategies, such as symbiotic radio, where passive IoT links synergistically coexist with primary ambient signals. Through this cooperative framework, the architecture significantly reduces operational costs, eliminates the logistical burden of battery maintenance, and ensures long-term environmental sustainability. Moreover, the convergence of integrated sensing and communication (ISAC) and artificial intelligence (AI) with low-power IoT unlocks unprecedented network capabilities. By embedding sensing functionalities directly within communication waveforms and employing edge learning for intelligent data processing, 6G-IoT systems can achieve centimeter-level localization and real-time environmental mapping. This fusion of communication, perception, and intelligence represents a fundamental departure from traditional communication-only IoT architectures, paving the way for a truly spatially-intelligent network.
+</p>
+
+<p>
+This workshop aims to bring together researchers and practitioners to discuss the synergy between energy-efficient transmission, sensing, and learning, laying the foundation for a seamless and sustainable 6G-IoT ecosystem. This workshop aims to address these challenges and explore innovative solutions.
+</p>
+
+<!-- ===== Topics ===== -->
+<div class="section-title">Topics of Interests</div>
+
+<div class="row">
+<div class="col">
+<ul>
+<li>Advance theoretical foundations</li>
+<li>Advances in backscatter, energy harvesting, and power-splitting architectures</li>
+<li>Symbiotic radios</li>
+<li>Channel modeling, estimation, and tracking</li>
+<li>Waveform design</li>
+<li>Multiple access and resource allocation</li>
+<li>High-precision localization</li>
+</ul>
+</div>
+
+<div class="col">
+<ul>
+<li>Collaborative sensing in massive IoT networks</li>
+<li>Integrated sensing, localization, and communication</li>
+<li>Adaptive and intelligent resource management</li>
+<li>Mobile edge computing for integrated communication and computing</li>
+<li>Integrated sensing, communication, and learning</li>
+<li>Prototyping, testbeds, experimental validation, and standardization activities</li>
+</ul>
+</div>
+</div>
+
+<!-- ===== Submission ===== -->
+<div class="section-title">Submission Instructions</div>
+
+<p>
+We call for original and unpublished papers formatted in the standard IEEE two-column format. Papers should not exceed six pages. All submissions will undergo peer review and accepted papers will be included in the IEEE PIMRC proceedings.
+</p>
+
+<p>
+Submit your papers via EDAS:
+<a href="https://edas.info" target="_blank">https://edas.info/listConferencesSubmit.php</a>
+</p>
+
+<!-- ===== Bottom ===== -->
+<div class="bottom">
+
+<div class="box">
+<div class="section-title">Workshop Chairs</div>
+<ul>
+<li>Qianqian Zhang, University of Electronic Science and Technology of China, China</li>
+<li>Zheng Chang, University of Jyvaskyla, Finland</li>
+<li>Chintha Tellambura, University of Alberta, Canada</li>
+<li>Pooi-Yuen Kam, The Chinese University of Hong Kong, Shenzhen. China</li>
+</ul>
+</div>
+
+<div class="box">
+<div class="section-title">Important Dates</div>
+<ul>
+<li><span class="bold">Submission Deadline:</span> 5 June 2026</li>
+<li><span class="bold">Acceptance Notification:</span> 8 July 2026</li>
+<li><span class="bold">Camera-ready papers:</span> 1 Aug 2026</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
